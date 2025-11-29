@@ -1,0 +1,328 @@
+/* OffboardingWizard Component Styles - Extends OnboardingWizard styles */
+.offboarding-wizard {
+  animation: fade-in 0.6s ease-out;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Inherit most styles from OnboardingWizard */
+.offboarding-wizard .wizard-header,
+.offboarding-wizard .wizard-title,
+.offboarding-wizard .wizard-subtitle,
+.offboarding-wizard .step-progress,
+.offboarding-wizard .step-indicator,
+.offboarding-wizard .step-circle,
+.offboarding-wizard .step-info,
+.offboarding-wizard .step-title,
+.offboarding-wizard .step-description,
+.offboarding-wizard .step-connector,
+.offboarding-wizard .wizard-content,
+.offboarding-wizard .step-header-info,
+.offboarding-wizard .current-step-title,
+.offboarding-wizard .step-counter,
+.offboarding-wizard .step-content,
+.offboarding-wizard .step-header,
+.offboarding-wizard .step-description,
+.offboarding-wizard .form-grid,
+.offboarding-wizard .form-group,
+.offboarding-wizard .form-label,
+.offboarding-wizard .form-input,
+.offboarding-wizard .add-btn,
+.offboarding-wizard .remove-btn,
+.offboarding-wizard .neon-btn,
+.offboarding-wizard .checkbox-container,
+.offboarding-wizard .checkmark,
+.offboarding-wizard .checkbox-label,
+.offboarding-wizard .required-badge,
+.offboarding-wizard .empty-state,
+.offboarding-wizard .review-container,
+.offboarding-wizard .review-section,
+.offboarding-wizard .review-title,
+.offboarding-wizard .review-card,
+.offboarding-wizard .review-grid,
+.offboarding-wizard .review-item,
+.offboarding-wizard .review-item-list,
+.offboarding-wizard .review-label,
+.offboarding-wizard .review-value,
+.offboarding-wizard .review-empty,
+.offboarding-wizard .submit-section,
+.offboarding-wizard .submit-title,
+.offboarding-wizard .submit-description,
+.offboarding-wizard .submit-actions,
+.offboarding-wizard .submit-btn,
+.offboarding-wizard .reset-btn,
+.offboarding-wizard .wizard-navigation,
+.offboarding-wizard .nav-btn {
+  /* Inherit all styles from OnboardingWizard.css */
+}
+
+/* Offboarding-specific color overrides */
+.offboarding-wizard .step-indicator.active .step-circle {
+  background: linear-gradient(135deg, var(--neon-orange), var(--neon-pink));
+  border-color: var(--neon-orange);
+  box-shadow: var(--shadow-glow) rgba(255, 107, 53, 0.4);
+}
+
+.offboarding-wizard .step-indicator.active .step-title {
+  color: var(--neon-orange);
+}
+
+.offboarding-wizard .nav-btn.primary {
+  background: linear-gradient(135deg, var(--neon-orange), var(--neon-pink));
+  box-shadow: var(--shadow-glow) rgba(255, 107, 53, 0.3);
+}
+
+.offboarding-wizard .nav-btn.primary:hover {
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
+  box-shadow: var(--shadow-intense) rgba(255, 107, 53, 0.4);
+}
+
+.offboarding-wizard .submit-btn {
+  background: linear-gradient(135deg, var(--neon-orange), var(--neon-pink));
+  box-shadow: var(--shadow-glow) rgba(255, 107, 53, 0.3);
+}
+
+.offboarding-wizard .submit-btn:hover {
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
+  box-shadow: var(--shadow-intense) rgba(255, 107, 53, 0.4);
+}
+
+/* Asset Collection Specific Styles */
+.asset-collection,
+.access-revocation,
+.exit-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.asset-card,
+.access-card,
+.task-card {
+  padding: 1.75rem;
+  border-radius: var(--border-radius);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--transition-smooth);
+}
+
+.asset-card:hover,
+.access-card:hover,
+.task-card:hover {
+  border-color: rgba(255, 107, 53, 0.3);
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+}
+
+.asset-card.collected,
+.access-card.revoked,
+.task-card.completed {
+  border-color: rgba(0, 255, 136, 0.4);
+  background: rgba(0, 255, 136, 0.05);
+}
+
+.asset-header,
+.access-header,
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.asset-info,
+.access-info,
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.asset-info h4,
+.access-info h4,
+.task-info h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.asset-actions,
+.access-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.asset-details,
+.access-details,
+.task-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+.task-details {
+  display: block;
+}
+
+.task-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+/* Summary Cards */
+.collection-summary,
+.revocation-summary,
+.task-summary {
+  padding: 1.75rem;
+  border-radius: var(--border-radius);
+  margin-top: 2rem;
+}
+
+.collection-summary h4,
+.revocation-summary h4,
+.task-summary h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  margin-bottom: 0.25rem;
+  color: var(--neon-orange);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Review Status Indicators */
+.review-status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+.review-status.completed {
+  background: rgba(0, 255, 136, 0.2);
+  color: var(--neon-green);
+}
+
+.review-status.pending {
+  background: rgba(255, 107, 53, 0.2);
+  color: var(--neon-orange);
+}
+
+/* Enhanced Checkbox Styling for Offboarding */
+.offboarding-wizard .checkbox-container input[type="checkbox"]:checked + .checkmark {
+  background: linear-gradient(135deg, var(--neon-orange), var(--neon-pink));
+  border-color: var(--neon-orange);
+}
+
+/* Loading States */
+.loading-spinner-small {
+  width: 16px;
+  height: 16px;
+  position: relative;
+}
+
+.loading-spinner-small .spinner-ring {
+  width: 100%;
+  height: 100%;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Employee Selection Enhancements */
+.offboarding-wizard .form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.offboarding-wizard .form-input[readonly] {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Step-specific Icon Styling */
+.offboarding-wizard .step-icon {
+  color: inherit;
+  transition: all var(--transition-fast);
+}
+
+.offboarding-wizard .step-indicator.active .step-icon,
+.offboarding-wizard .step-indicator.completed .step-icon {
+  transform: scale(1.1);
+}
+
+/* Responsive Design for Offboarding */
+@media (max-width: 768px) {
+  .offboarding-wizard .asset-details,
+  .offboarding-wizard .access-details {
+    grid-template-columns: 1fr;
+  }
+  
+  .offboarding-wizard .asset-header,
+  .offboarding-wizard .access-header,
+  .offboarding-wizard .task-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .offboarding-wizard .asset-actions,
+  .offboarding-wizard .access-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .offboarding-wizard .summary-stats {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .offboarding-wizard .asset-card,
+  .offboarding-wizard .access-card,
+  .offboarding-wizard .task-card {
+    padding: 1.25rem;
+  }
+  
+  .offboarding-wizard .collection-summary,
+  .offboarding-wizard .revocation-summary,
+  .offboarding-wizard .task-summary {
+    padding: 1.25rem;
+  }
+}

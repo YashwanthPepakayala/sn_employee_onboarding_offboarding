@@ -1,0 +1,22 @@
+{
+    "name": "x-1595389-employee-onb",
+    "version": "1.0.0",
+    "description": "[BUILD AGENT GENERATED]:  A comprehensive employee lifecycle management application featuring onboarding workflows with device provisioning and access management, plus offboarding processes with asset collection and exit documentation. Includes a premium futuristic UI with neon-themed design and complete backend automation.",
+    "license": "UNLICENSED",
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.0.2",
+        "@servicenow/glide": "26.0.1",
+        "eslint": "8.50.0",
+        "@servicenow/eslint-plugin-sdk-app-plugin": "4.0.2"
+    },
+    "dependencies": {
+        "react": "18.2.0",
+        "react-dom": "18.2.0"
+    }
+}
